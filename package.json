@@ -7,6 +7,6 @@
         "dev:backend": "cd backend && uv run uvicorn app.main:app --reload --port 8000"
     },
     "devDependencies": {
-        "concurrently": "^9.2.1"
+        "concurrently": "^9.2.5"
     }
 }
